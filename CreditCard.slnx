@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CreditCard/CreditCard.csproj" />
+  <Project Path="LibraryCreditCard/LibraryCreditCard.csproj" Id="cb0e425f-fa81-4652-82a2-9d86afeca61c" />
+</Solution>
